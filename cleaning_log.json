@@ -1,0 +1,109 @@
+{
+  "before": {
+    "label": "before_cleaning",
+    "rows": 2823,
+    "columns": 25,
+    "duplicate_rows": 0,
+    "missing_total": 4083,
+    "missing_by_column": {
+      "ADDRESSLINE2": 2521,
+      "STATE": 1486,
+      "POSTALCODE": 76
+    }
+  },
+  "after": {
+    "label": "after_cleaning",
+    "rows": 2823,
+    "columns": 26,
+    "duplicate_rows": 0,
+    "missing_total": 4083,
+    "missing_by_column": {
+      "addressline2": 2521,
+      "state": 1486,
+      "postalcode": 76
+    },
+    "status_values": [
+      "Cancelled",
+      "Disputed",
+      "In Process",
+      "On Hold",
+      "Resolved",
+      "Shipped"
+    ],
+    "territory_values": [
+      "APAC",
+      "EMEA",
+      "Japan",
+      "NA"
+    ]
+  },
+  "transformations": {
+    "column_standardization": {
+      "before": [
+        "ORDERNUMBER",
+        "QUANTITYORDERED",
+        "PRICEEACH",
+        "ORDERLINENUMBER",
+        "SALES",
+        "ORDERDATE",
+        "STATUS",
+        "QTR_ID",
+        "MONTH_ID",
+        "YEAR_ID",
+        "PRODUCTLINE",
+        "MSRP",
+        "PRODUCTCODE",
+        "CUSTOMERNAME",
+        "PHONE",
+        "ADDRESSLINE1",
+        "ADDRESSLINE2",
+        "CITY",
+        "STATE",
+        "POSTALCODE",
+        "COUNTRY",
+        "TERRITORY",
+        "CONTACTLASTNAME",
+        "CONTACTFIRSTNAME",
+        "DEALSIZE"
+      ],
+      "after": [
+        "ordernumber",
+        "quantityordered",
+        "priceeach",
+        "orderlinenumber",
+        "sales",
+        "orderdate",
+        "status",
+        "qtr_id",
+        "month_id",
+        "year_id",
+        "productline",
+        "msrp",
+        "productcode",
+        "customername",
+        "phone",
+        "addressline1",
+        "addressline2",
+        "city",
+        "state",
+        "postalcode",
+        "country",
+        "territory",
+        "contactlastname",
+        "contactfirstname",
+        "dealsize"
+      ]
+    },
+    "invalid_orderdate_rows": 0,
+    "duplicates_removed": 0,
+    "rows_removed_missing_required": 0,
+    "rows_removed_negative_values": 0,
+    "status_default_used": "Shipped",
+    "dealsize_default_used": "Medium",
+    "sales_outliers_capped": 81,
+    "sales_iqr_bounds": {
+      "lower": -1253.4249999999993,
+      "upper": 7964.855
+    }
+  }
+}
